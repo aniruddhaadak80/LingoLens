@@ -85,8 +85,9 @@
   },
   "overrides": {
     "postcss-selector-parser": "^7.1.6",
-    "minimatch": "^11.0.1",
-    "glob": "^14.0.2",
-    "follow-redirects": "^1.16.2"
+    "minimatch": "^11.0.8",
+    "glob": "^14.0.6",
+    "follow-redirects": "^1.16.2",
+    "cross-spawn": "^7.1.2"
   }
 }
